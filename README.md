@@ -129,6 +129,11 @@ Offers Zarr-formatted data in 0.25° lat-lon grids or native ERA5 grids, optimiz
   📒[paper](https://doi.org/10.1029/2021MS002954) 🔗[https](https://zenodo.org/record/7064308)  
   It consists of NorESM2 simulation outputs with associated forcing data processed in to a consistent format from a variety of experiments performed for CMIP6. Multiple ensemble members are included where available.  
 
+- [OroFlow-ERA5-HRRR-3km](https://huggingface.co/datasets/Divi19/oroflow-era5-hrrr-3km)
+
+  🔗[huggingface](https://huggingface.co/datasets/Divi19/oroflow-era5-hrrr-3km) 🔗[github](https://github.com/Divi19/Oro_Flow)  
+  5-year (2021–2025) paired 25 km ARCO-ERA5 and 3 km NOAA HRRRv4 weather downscaling dataset with 3 km topography across 4 US regimes (including a held-out zero-shot Cascades mountain test split).
+
 
 ## Models
 
@@ -161,6 +166,10 @@ Offers Zarr-formatted data in 0.25° lat-lon grids or native ERA5 grids, optimiz
 #### NowcastNet
 - [NowcastNet - Tsinghua](https://doi.org/10.24433/CO.0832447.v1)
 - Nonlinear nowcasting model for extreme precipitation
+
+#### OroFlow-3km
+- [OroFlow-3km](https://github.com/Divi19/Oro_Flow) · [Weights](https://huggingface.co/Divi19/oroflow-3km) · [Live Demo](https://huggingface.co/spaces/Divi19/OroFlow-3km)
+- Lightweight (73.3M) pure-PyTorch terrain-aware Residual Rectified Flow model for 25 km ERA5 to 3 km HRRR weather downscaling
 
 #### Pangu
 - [Pangu - Huawei](https://github.com/198808xc/Pangu-Weather)
